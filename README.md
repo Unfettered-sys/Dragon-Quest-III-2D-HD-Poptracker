@@ -1,3 +1,5 @@
+#Disclaimer - This was created with ChatGPT as a personal project to create a Poptracker pack for DQ III
+
 # Dragon Quest III HD-2D Archipelago Map Tracker
 
 Community-use prototype for PopTracker 0.33 or newer. The pack combines the DQ3AP shared map archive with location and item IDs from DQ3AP. It uses the archive's map markers and groups checks in their associated popups, following the map-based navigation style of the Pokémon Crystal tracker.
