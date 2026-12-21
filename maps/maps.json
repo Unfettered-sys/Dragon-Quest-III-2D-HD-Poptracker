@@ -1,0 +1,1466 @@
+[
+  {
+    "name": "overworld_map",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/overworldmap1.png"
+  },
+  {
+    "name": "aliahan_continent_aliahan_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/aliahan0.png"
+  },
+  {
+    "name": "aliahan_continent_aliahan_well",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/aliahan4.png"
+  },
+  {
+    "name": "aliahan_continent_aliahan_aliahan_castle_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/aliahan2.png"
+  },
+  {
+    "name": "aliahan_continent_aliahan_aliahan_castle_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/aliahan1.png"
+  },
+  {
+    "name": "aliahan_continent_aliahan_aliahan_castle_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/aliahan3.png"
+  },
+  {
+    "name": "aliahan_continent_reeve",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/reeve.png"
+  },
+  {
+    "name": "aliahan_continent_shrine_of_the_plains",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrineplains0.png"
+  },
+  {
+    "name": "aliahan_continent_promontory_passage",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/promontorypassage1.png"
+  },
+  {
+    "name": "aliahan_continent_dreamer_s_tower_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/dreamerstower4.png"
+  },
+  {
+    "name": "aliahan_continent_dreamer_s_tower_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/dreamerstower3.png"
+  },
+  {
+    "name": "aliahan_continent_dreamer_s_tower_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/dreamerstower2.png"
+  },
+  {
+    "name": "aliahan_continent_dreamer_s_tower_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/dreamerstower1.png"
+  },
+  {
+    "name": "aliahan_continent_dreamer_s_tower_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/dreamerstower0.png"
+  },
+  {
+    "name": "aliahan_continent_little_shrine",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/littleshrine.png"
+  },
+  {
+    "name": "aliahan_continent_path_of_promise_exterior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pathpromise0.png"
+  },
+  {
+    "name": "aliahan_continent_path_of_promise_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pathpromise1.png"
+  },
+  {
+    "name": "aliahan_continent_path_of_promise_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pathpromise2.png"
+  },
+  {
+    "name": "aliahan_continent_path_of_promise_b3_hole",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pathpromise4.png"
+  },
+  {
+    "name": "aliahan_continent_path_of_promise_b3_exit",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pathpromise3.png"
+  },
+  {
+    "name": "northwest_region_shrine_of_promise_exterior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrinepromise0.png"
+  },
+  {
+    "name": "northwest_region_shrine_of_promise_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrinepromise1.png"
+  },
+  {
+    "name": "northwest_region_romaria_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria0.png"
+  },
+  {
+    "name": "northwest_region_romaria_monster_arena",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria8.png"
+  },
+  {
+    "name": "northwest_region_romaria_romaria_castle_west_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria6.png"
+  },
+  {
+    "name": "northwest_region_romaria_romaria_castle_east_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria5.png"
+  },
+  {
+    "name": "northwest_region_romaria_romaria_castle_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria2.png"
+  },
+  {
+    "name": "northwest_region_romaria_romaria_castle_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria1.png"
+  },
+  {
+    "name": "northwest_region_romaria_romaria_castle_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romaria7.png"
+  },
+  {
+    "name": "northwest_region_romarian_road",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romarianroad.png"
+  },
+  {
+    "name": "northwest_region_romarian_outpost_exterior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romarianoutpost0.png"
+  },
+  {
+    "name": "northwest_region_romarian_outpost_passage",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/romarianoutpost1.png"
+  },
+  {
+    "name": "northwest_region_khoryv",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/khoryv.png"
+  },
+  {
+    "name": "northwest_region_norvik",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/norvik.png"
+  },
+  {
+    "name": "northwest_region_faerie_village_village",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/faerie0.png"
+  },
+  {
+    "name": "northwest_region_faerie_village_faerie_queen_house",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/faerie1.png"
+  },
+  {
+    "name": "northwest_region_underground_lake_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/undergroundlake0.png"
+  },
+  {
+    "name": "northwest_region_underground_lake_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/undergroundlake1.png"
+  },
+  {
+    "name": "northwest_region_underground_lake_b2_loop",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/undergroundlake2.png"
+  },
+  {
+    "name": "northwest_region_underground_lake_b3",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/undergroundlake3.png"
+  },
+  {
+    "name": "northwest_region_underground_lake_b4",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/undergroundlake4.png"
+  },
+  {
+    "name": "northwest_region_skyfell_tower_6f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/skyfelltower5.png"
+  },
+  {
+    "name": "northwest_region_skyfell_tower_5f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/skyfelltower4.png"
+  },
+  {
+    "name": "northwest_region_skyfell_tower_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/skyfelltower3.png"
+  },
+  {
+    "name": "northwest_region_skyfell_tower_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/skyfelltower2.png"
+  },
+  {
+    "name": "northwest_region_skyfell_tower_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/skyfelltower1.png"
+  },
+  {
+    "name": "northwest_region_skyfell_tower_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/skyfelltower0.png"
+  },
+  {
+    "name": "northwest_region_edina_castle_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/edina2.png"
+  },
+  {
+    "name": "northwest_region_edina_castle_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/edina1.png"
+  },
+  {
+    "name": "northwest_region_edina_castle_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/edina0.png"
+  },
+  {
+    "name": "northwest_region_edina_castle_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/edina3.png"
+  },
+  {
+    "name": "northwest_region_edina_castle_b1_secret_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/edina4.png"
+  },
+  {
+    "name": "great_desert_region_nordy_s_grotto",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/nordysgrotto0.png"
+  },
+  {
+    "name": "great_desert_region_asham",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/asham.png"
+  },
+  {
+    "name": "great_desert_region_desert_shrine",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/desertshrine0.png"
+  },
+  {
+    "name": "great_desert_region_ibis_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis0.png"
+  },
+  {
+    "name": "great_desert_region_ibis_monster_arena",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis8.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis4.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis3.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis2.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis1.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_secret_passage",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis7.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis5.png"
+  },
+  {
+    "name": "great_desert_region_ibis_palace_of_ibis_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ibis6.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_5f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid5.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid4.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid3.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid2.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid1.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid0.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid6.png"
+  },
+  {
+    "name": "great_desert_region_pyramid_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pyramid7.png"
+  },
+  {
+    "name": "portoga_region_portoga_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/portoga0.png"
+  },
+  {
+    "name": "portoga_region_portoga_portoga_castle",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/portoga1.png"
+  },
+  {
+    "name": "portoga_region_portoga_lighthouse_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/portogalighthouse3.png"
+  },
+  {
+    "name": "portoga_region_portoga_lighthouse_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/portogalighthouse2.png"
+  },
+  {
+    "name": "portoga_region_portoga_lighthouse_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/portogalighthouse1.png"
+  },
+  {
+    "name": "portoga_region_portoga_lighthouse_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/portogalighthouse0.png"
+  },
+  {
+    "name": "central_region_olivia_s_promontary",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/olivia.png"
+  },
+  {
+    "name": "central_region_baharata",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baharata.png"
+  },
+  {
+    "name": "central_region_kidnapper_s_cave_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/kidnapperscave0.png"
+  },
+  {
+    "name": "central_region_kidnapper_s_cave_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/kidnapperscave1.png"
+  },
+  {
+    "name": "central_region_alltrades_abbey_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/alltradesabbey1.png"
+  },
+  {
+    "name": "central_region_alltrades_abbey_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/alltradesabbey0.png"
+  },
+  {
+    "name": "central_region_alltrades_abbey_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/alltradesabbey2.png"
+  },
+  {
+    "name": "central_region_wayfarer_s_inn",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/wayfarerinn.png"
+  },
+  {
+    "name": "central_region_mur",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/mur.png"
+  },
+  {
+    "name": "central_region_tower_of_transcendence_5f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/towertranscendence4.png"
+  },
+  {
+    "name": "central_region_tower_of_transcendence_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/towertranscendence3.png"
+  },
+  {
+    "name": "central_region_tower_of_transcendence_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/towertranscendence2.png"
+  },
+  {
+    "name": "central_region_tower_of_transcendence_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/towertranscendence1.png"
+  },
+  {
+    "name": "central_region_tower_of_transcendence_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/towertranscendence0.png"
+  },
+  {
+    "name": "central_region_shrine_of_the_dwarf",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrinedwarf.png"
+  },
+  {
+    "name": "central_region_jipang_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/jipang0.png"
+  },
+  {
+    "name": "central_region_jipang_pimiko_s_palace",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/jipang1.png"
+  },
+  {
+    "name": "central_region_jipang_well_well",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/jipang3.png"
+  },
+  {
+    "name": "central_region_jipang_well_monster_arena",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/jipang2.png"
+  },
+  {
+    "name": "central_region_orochi_s_lair_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/orochilair0.png"
+  },
+  {
+    "name": "central_region_orochi_s_lair_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/orochilair1.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_throne_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/castledragonqueen4.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_interior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/castledragonqueen1.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/castledragonqueen0.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_starting_area",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon0.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_1st_area_maw_of_the_necrogond_cave_1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon1.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_2nd_area_maw_of_the_necrogond_cave_2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon2.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_3rd_area_orochi_s_lair",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon3.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_4th_area_pyramid",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon4.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_church_area_tantegel_castle",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon6.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_5th_area_underground_lake",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon7.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_6th_area_maw_of_the_necrogond_bridge",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon10.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_7th_area_manoza_castle",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon8.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_8th_area_monster_arena",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon5.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_final_area_portoga_lighthouse",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/postgamedungeon9.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_throne_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/cloudsgatecitadel1.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_lower_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/cloudsgatecitadel0.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_6f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/citadeltower5.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_5f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/citadeltower4.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/citadeltower3.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/citadeltower2.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/citadeltower1.png"
+  },
+  {
+    "name": "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/citadeltower0.png"
+  },
+  {
+    "name": "eastern_continent_teleportal_shrine",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/teleportalshrine.png"
+  },
+  {
+    "name": "eastern_continent_persistence",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/persistence.png"
+  },
+  {
+    "name": "eastern_continent_spirit_spring",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/spiritspring.png"
+  },
+  {
+    "name": "eastern_continent_fifer_s_spire_5f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/fifersspire5.png"
+  },
+  {
+    "name": "eastern_continent_fifer_s_spire_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/fifersspire4.png"
+  },
+  {
+    "name": "eastern_continent_fifer_s_spire_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/fifersspire3.png"
+  },
+  {
+    "name": "eastern_continent_fifer_s_spire_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/fifersspire2.png"
+  },
+  {
+    "name": "eastern_continent_fifer_s_spire_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/fifersspire1.png"
+  },
+  {
+    "name": "eastern_continent_fifer_s_spire_entrance",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/fifersspire0.png"
+  },
+  {
+    "name": "eastern_continent_pirates_den_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/piratesden1.png"
+  },
+  {
+    "name": "eastern_continent_pirates_den_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/piratesden2.png"
+  },
+  {
+    "name": "eastern_continent_pirates_den_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/piratesden0.png"
+  },
+  {
+    "name": "eastern_continent_pirates_den_secret_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/piratesden3.png"
+  },
+  {
+    "name": "eastern_continent_merchantburg",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/merchantburg6.png"
+  },
+  {
+    "name": "southern_mountains_region_wayfarer_s_shrine",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/wayfarershrine.png"
+  },
+  {
+    "name": "southern_mountains_region_theddon",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/theddon.png"
+  },
+  {
+    "name": "southern_mountains_region_mt_necrogond",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogond.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_exit",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave7.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_l4",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave6.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_l3",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave5.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_l2_hole",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave4.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_l2_loop",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave3.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_l2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave2.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_l1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave1.png"
+  },
+  {
+    "name": "southern_mountains_region_maw_of_the_necrogond_entrance",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondcave0.png"
+  },
+  {
+    "name": "southern_mountains_region_necrogond_shrine_interior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondshrine1.png"
+  },
+  {
+    "name": "southern_mountains_region_necrogond_shrine_exterior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/necrogondshrine0.png"
+  },
+  {
+    "name": "southern_mountains_region_pit_of_giaga",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/pitofgiaga.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_baramos_den",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair10.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_1f_throne_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair5.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_1f_south_east_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair2.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_1f_central_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair3.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_1f_east_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair4.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_entrance",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair1.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_surroundings",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair0.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_b1_passageway_jail",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair7.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_b1_passageway_path",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair9.png"
+  },
+  {
+    "name": "southern_mountains_region_baramos_lair_b1_passageway_underground",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/baramoslair8.png"
+  },
+  {
+    "name": "manoza_region_wayfarer_s_chapel",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/wayfarerchapel.png"
+  },
+  {
+    "name": "manoza_region_manoza_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza0.png"
+  },
+  {
+    "name": "manoza_region_manoza_monster_arena",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza7.png"
+  },
+  {
+    "name": "manoza_region_manoza_manoza_castle_2f_bedroom",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza3.png"
+  },
+  {
+    "name": "manoza_region_manoza_manoza_castle_east_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza2.png"
+  },
+  {
+    "name": "manoza_region_manoza_manoza_castle_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza1.png"
+  },
+  {
+    "name": "manoza_region_manoza_manoza_castle_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza4.png"
+  },
+  {
+    "name": "manoza_region_manoza_manoza_castle_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manoza5.png"
+  },
+  {
+    "name": "manoza_region_manoza_cave_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manozacave0.png"
+  },
+  {
+    "name": "manoza_region_manoza_cave_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manozacave1.png"
+  },
+  {
+    "name": "manoza_region_manoza_cave_b3",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manozacave2.png"
+  },
+  {
+    "name": "manoza_region_manoza_cave_b4",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/manozacave3.png"
+  },
+  {
+    "name": "ocean_areas_shrine_of_the_everbird",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrineeverbird.png"
+  },
+  {
+    "name": "ocean_areas_grimland_hermitage",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/grimland1.png"
+  },
+  {
+    "name": "ocean_areas_grimland_exterior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/grimland0.png"
+  },
+  {
+    "name": "ocean_areas_lozamii",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/lozamii.png"
+  },
+  {
+    "name": "ocean_areas_lanson_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/lanson0.png"
+  },
+  {
+    "name": "ocean_areas_lanson_gaia_s_navel_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/gaianavel0.png"
+  },
+  {
+    "name": "ocean_areas_lanson_gaia_s_navel_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/gaianavel4.png"
+  },
+  {
+    "name": "ocean_areas_lanson_gaia_s_navel_b3",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/gaianavel5.png"
+  },
+  {
+    "name": "ocean_areas_lanson_gaia_s_navel_b4",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/gaianavel6.png"
+  },
+  {
+    "name": "ocean_areas_shallows_shrine",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shallowshrine.png"
+  },
+  {
+    "name": "ocean_areas_ghost_ship_deck",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ghostship0.png"
+  },
+  {
+    "name": "ocean_areas_ghost_ship_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/ghostship1.png"
+  },
+  {
+    "name": "ocean_areas_shrine_of_shackles",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrineshackles.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_entrance",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials0.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_west_trial",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials1.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_south_trial",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials2.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_east_trial",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials3.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_north_west_trial",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials4.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_north_east_trial",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials5.png"
+  },
+  {
+    "name": "ocean_areas_temple_of_trials_grand_dragon_room",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/templetrials6.png"
+  },
+  {
+    "name": "alefgard_map",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/overworldmap2.png"
+  },
+  {
+    "name": "alefgard_areas_west_tantegel_harbour",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/westharbour0.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel0.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_tantegel_castle_2f_tower",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel3.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_tantegel_castle_2f_bedrooms",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel4.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_tantegel_castle_2f_throne",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel2.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_tantegel_castle_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel1.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_tantegel_castle_gardens",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel5.png"
+  },
+  {
+    "name": "alefgard_areas_tantegel_tantegel_castle_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/tantegel6.png"
+  },
+  {
+    "name": "alefgard_areas_galen_s_house_interior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/galenhouse1.png"
+  },
+  {
+    "name": "alefgard_areas_galen_s_house_exterior",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/galenhouse0.png"
+  },
+  {
+    "name": "alefgard_areas_galen_s_house_basement",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/galenhouse2.png"
+  },
+  {
+    "name": "alefgard_areas_talontear_tunnel_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/talonteartunnel0.png"
+  },
+  {
+    "name": "alefgard_areas_talontear_tunnel_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/talonteartunnel1.png"
+  },
+  {
+    "name": "alefgard_areas_talontear_tunnel_b3",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/talonteartunnel2.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_5f_central",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower10.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_5f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower9.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_4f_central",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower8.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_4f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower7.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_3f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower6.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower5.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_1f_top",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower3.png"
+  },
+  {
+    "name": "alefgard_areas_tower_of_rubiss_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rubisstower0.png"
+  },
+  {
+    "name": "alefgard_areas_kol",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/kol.png"
+  },
+  {
+    "name": "alefgard_areas_quagmire_cave",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/quagmirecave.png"
+  },
+  {
+    "name": "alefgard_areas_craggy_cave_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/craggycave0.png"
+  },
+  {
+    "name": "alefgard_areas_craggy_cave_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/craggycave1.png"
+  },
+  {
+    "name": "alefgard_areas_craggy_cave_b2_underground",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/craggycave2.png"
+  },
+  {
+    "name": "alefgard_areas_damdara",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/damdara.png"
+  },
+  {
+    "name": "alefgard_areas_sanctum",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/sanctum.png"
+  },
+  {
+    "name": "alefgard_areas_cantlin_town",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/cantlin0.png"
+  },
+  {
+    "name": "alefgard_areas_cantlin_monster_arena",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/cantlin1.png"
+  },
+  {
+    "name": "alefgard_areas_shrine_of_the_spirit_2f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrinespirit1.png"
+  },
+  {
+    "name": "alefgard_areas_shrine_of_the_spirit_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/shrinespirit0.png"
+  },
+  {
+    "name": "alefgard_areas_rimuldar",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/rimuldar.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_1f",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel0.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_b1",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel1.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_b2",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel3.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_b3_hole",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel5.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_b3",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel4.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_b4",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel6.png"
+  },
+  {
+    "name": "alefgard_areas_zoma_s_citadel_altar_of_sacrifice",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "img": "images/zomacitadel7.png"
+  },
+  {
+    "name": "unplaced",
+    "img": "images/index.png",
+    "location_size": 24,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_0",
+    "img": "images/regions/overview_region_0.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_1",
+    "img": "images/regions/overview_region_1.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_2",
+    "img": "images/regions/overview_region_2.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_3",
+    "img": "images/regions/overview_region_3.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_4",
+    "img": "images/regions/overview_region_4.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_5",
+    "img": "images/regions/overview_region_5.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_6",
+    "img": "images/regions/overview_region_6.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_7",
+    "img": "images/regions/overview_region_7.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_8",
+    "img": "images/regions/overview_region_8.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  },
+  {
+    "name": "overview_region_9",
+    "img": "images/regions/overview_region_9.png",
+    "location_size": 30,
+    "location_border_thickness": 2
+  }
+]

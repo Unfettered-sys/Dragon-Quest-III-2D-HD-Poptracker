@@ -1,0 +1,2776 @@
+{
+  "region_1": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_0"
+          ]
+        }
+      },
+      {
+        "title": "Aliahan",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_aliahan_town"
+                ]
+              }
+            },
+            {
+              "title": "Well",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_aliahan_well"
+                ]
+              }
+            },
+            {
+              "title": "Aliahan Castle",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "aliahan_continent_aliahan_aliahan_castle_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "aliahan_continent_aliahan_aliahan_castle_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "aliahan_continent_aliahan_aliahan_castle_b1"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Reeve",
+        "content": {
+          "type": "map",
+          "maps": [
+            "aliahan_continent_reeve"
+          ]
+        }
+      },
+      {
+        "title": "Shrine of the Plains",
+        "content": {
+          "type": "map",
+          "maps": [
+            "aliahan_continent_shrine_of_the_plains"
+          ]
+        }
+      },
+      {
+        "title": "Promontory Passage",
+        "content": {
+          "type": "map",
+          "maps": [
+            "aliahan_continent_promontory_passage"
+          ]
+        }
+      },
+      {
+        "title": "Dreamer's Tower",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_dreamer_s_tower_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_dreamer_s_tower_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_dreamer_s_tower_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_dreamer_s_tower_1f"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_dreamer_s_tower_b1"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Little Shrine",
+        "content": {
+          "type": "map",
+          "maps": [
+            "aliahan_continent_little_shrine"
+          ]
+        }
+      },
+      {
+        "title": "Path of Promise",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Exterior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_path_of_promise_exterior"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_path_of_promise_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_path_of_promise_b2"
+                ]
+              }
+            },
+            {
+              "title": "B3 (Hole)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_path_of_promise_b3_hole"
+                ]
+              }
+            },
+            {
+              "title": "B3 (Exit)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "aliahan_continent_path_of_promise_b3_exit"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_2": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_1"
+          ]
+        }
+      },
+      {
+        "title": "Shrine of Promise",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Exterior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_shrine_of_promise_exterior"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_shrine_of_promise_b1"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Romaria",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_romaria_town"
+                ]
+              }
+            },
+            {
+              "title": "Monster Arena",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_romaria_monster_arena"
+                ]
+              }
+            },
+            {
+              "title": "Romaria Castle",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "West Tower",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "northwest_region_romaria_romaria_castle_west_tower"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "East Tower",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "northwest_region_romaria_romaria_castle_east_tower"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "northwest_region_romaria_romaria_castle_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "northwest_region_romaria_romaria_castle_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "northwest_region_romaria_romaria_castle_b1"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Romarian Road",
+        "content": {
+          "type": "map",
+          "maps": [
+            "northwest_region_romarian_road"
+          ]
+        }
+      },
+      {
+        "title": "Romarian Outpost",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Exterior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_romarian_outpost_exterior"
+                ]
+              }
+            },
+            {
+              "title": "Passage",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_romarian_outpost_passage"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Khoryv",
+        "content": {
+          "type": "map",
+          "maps": [
+            "northwest_region_khoryv"
+          ]
+        }
+      },
+      {
+        "title": "Norvik",
+        "content": {
+          "type": "map",
+          "maps": [
+            "northwest_region_norvik"
+          ]
+        }
+      },
+      {
+        "title": "Faerie Village",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Village",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_faerie_village_village"
+                ]
+              }
+            },
+            {
+              "title": "Faerie Queen House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_faerie_village_faerie_queen_house"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Underground Lake",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_underground_lake_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_underground_lake_b2"
+                ]
+              }
+            },
+            {
+              "title": "B2 (Loop)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_underground_lake_b2_loop"
+                ]
+              }
+            },
+            {
+              "title": "B3",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_underground_lake_b3"
+                ]
+              }
+            },
+            {
+              "title": "B4",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_underground_lake_b4"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Skyfell Tower",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "6F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_skyfell_tower_6f"
+                ]
+              }
+            },
+            {
+              "title": "5F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_skyfell_tower_5f"
+                ]
+              }
+            },
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_skyfell_tower_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_skyfell_tower_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_skyfell_tower_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_skyfell_tower_1f"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Edina Castle",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_edina_castle_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_edina_castle_1f"
+                ]
+              }
+            },
+            {
+              "title": "Surroundings",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_edina_castle_surroundings"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_edina_castle_b1"
+                ]
+              }
+            },
+            {
+              "title": "B1 (Secret Room)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "northwest_region_edina_castle_b1_secret_room"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_3": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_2"
+          ]
+        }
+      },
+      {
+        "title": "Nordy's Grotto",
+        "content": {
+          "type": "map",
+          "maps": [
+            "great_desert_region_nordy_s_grotto"
+          ]
+        }
+      },
+      {
+        "title": "Asham",
+        "content": {
+          "type": "map",
+          "maps": [
+            "great_desert_region_asham"
+          ]
+        }
+      },
+      {
+        "title": "Desert Shrine",
+        "content": {
+          "type": "map",
+          "maps": [
+            "great_desert_region_desert_shrine"
+          ]
+        }
+      },
+      {
+        "title": "Ibis",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_ibis_town"
+                ]
+              }
+            },
+            {
+              "title": "Monster Arena",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_ibis_monster_arena"
+                ]
+              }
+            },
+            {
+              "title": "Palace of Ibis",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Surroundings",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_surroundings"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Secret Passage",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_secret_passage"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_b1"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B2",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "great_desert_region_ibis_palace_of_ibis_b2"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Pyramid",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "5F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_5f"
+                ]
+              }
+            },
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_1f"
+                ]
+              }
+            },
+            {
+              "title": "Surroundings",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_surroundings"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "great_desert_region_pyramid_b2"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_4": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_3"
+          ]
+        }
+      },
+      {
+        "title": "Portoga",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "portoga_region_portoga_town"
+                ]
+              }
+            },
+            {
+              "title": "Portoga Castle",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "portoga_region_portoga_portoga_castle"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Portoga Lighthouse",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "portoga_region_portoga_lighthouse_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "portoga_region_portoga_lighthouse_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "portoga_region_portoga_lighthouse_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "portoga_region_portoga_lighthouse_1f"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_5": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_4"
+          ]
+        }
+      },
+      {
+        "title": "Olivia's Promontary",
+        "content": {
+          "type": "map",
+          "maps": [
+            "central_region_olivia_s_promontary"
+          ]
+        }
+      },
+      {
+        "title": "Baharata",
+        "content": {
+          "type": "map",
+          "maps": [
+            "central_region_baharata"
+          ]
+        }
+      },
+      {
+        "title": "Kidnapper's Cave",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_kidnapper_s_cave_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_kidnapper_s_cave_b2"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Alltrades Abbey",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_alltrades_abbey_1f"
+                ]
+              }
+            },
+            {
+              "title": "Surroundings",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_alltrades_abbey_surroundings"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_alltrades_abbey_b1"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Wayfarer's Inn",
+        "content": {
+          "type": "map",
+          "maps": [
+            "central_region_wayfarer_s_inn"
+          ]
+        }
+      },
+      {
+        "title": "Mur",
+        "content": {
+          "type": "map",
+          "maps": [
+            "central_region_mur"
+          ]
+        }
+      },
+      {
+        "title": "Tower of Transcendence",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "5F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_tower_of_transcendence_5f"
+                ]
+              }
+            },
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_tower_of_transcendence_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_tower_of_transcendence_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_tower_of_transcendence_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_tower_of_transcendence_1f"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Shrine of the Dwarf",
+        "content": {
+          "type": "map",
+          "maps": [
+            "central_region_shrine_of_the_dwarf"
+          ]
+        }
+      },
+      {
+        "title": "Jipang",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_jipang_town"
+                ]
+              }
+            },
+            {
+              "title": "Pimiko's Palace",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_jipang_pimiko_s_palace"
+                ]
+              }
+            },
+            {
+              "title": "Well",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Well",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_jipang_well_well"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Monster Arena",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_jipang_well_monster_arena"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Orochi's Lair",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_orochi_s_lair_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_orochi_s_lair_b2"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Castle of the Dragon Queen",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Throne Room",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_castle_of_the_dragon_queen_throne_room"
+                ]
+              }
+            },
+            {
+              "title": "Interior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_castle_of_the_dragon_queen_interior"
+                ]
+              }
+            },
+            {
+              "title": "Surroundings",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "central_region_castle_of_the_dragon_queen_surroundings"
+                ]
+              }
+            },
+            {
+              "title": "???",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Starting Area",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_starting_area"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1st Area (Maw of the Necrogond Cave 1)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_1st_area_maw_of_the_necrogond_cave_1"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2nd Area (Maw of the Necrogond Cave 2)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_2nd_area_maw_of_the_necrogond_cave_2"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3rd Area (Orochi's Lair)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_3rd_area_orochi_s_lair"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "4th Area (Pyramid)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_4th_area_pyramid"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Church Area (Tantegel Castle)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_church_area_tantegel_castle"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "5th Area (Underground Lake)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_5th_area_underground_lake"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "6th Area (Maw of the Necrogond Bridge)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_6th_area_maw_of_the_necrogond_bridge"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "7th Area (Manoza Castle)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_7th_area_manoza_castle"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "8th Area (Monster Arena)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_8th_area_monster_arena"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Final Area (Portoga Lighthouse)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "central_region_castle_of_the_dragon_queen_final_area_portoga_lighthouse"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Cloudsgate Citadel",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "Throne Room",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_throne_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Lower Room",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_lower_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Citadel Tower",
+                          "content": {
+                            "type": "tabbed",
+                            "tabs": [
+                              {
+                                "title": "6F",
+                                "content": {
+                                  "type": "map",
+                                  "maps": [
+                                    "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_6f"
+                                  ]
+                                }
+                              },
+                              {
+                                "title": "5F",
+                                "content": {
+                                  "type": "map",
+                                  "maps": [
+                                    "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_5f"
+                                  ]
+                                }
+                              },
+                              {
+                                "title": "4F",
+                                "content": {
+                                  "type": "map",
+                                  "maps": [
+                                    "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_4f"
+                                  ]
+                                }
+                              },
+                              {
+                                "title": "3F",
+                                "content": {
+                                  "type": "map",
+                                  "maps": [
+                                    "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_3f"
+                                  ]
+                                }
+                              },
+                              {
+                                "title": "2F",
+                                "content": {
+                                  "type": "map",
+                                  "maps": [
+                                    "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_2f"
+                                  ]
+                                }
+                              },
+                              {
+                                "title": "1F",
+                                "content": {
+                                  "type": "map",
+                                  "maps": [
+                                    "central_region_castle_of_the_dragon_queen_cloudsgate_citadel_citadel_tower_1f"
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_6": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_5"
+          ]
+        }
+      },
+      {
+        "title": "Teleportal Shrine",
+        "content": {
+          "type": "map",
+          "maps": [
+            "eastern_continent_teleportal_shrine"
+          ]
+        }
+      },
+      {
+        "title": "Persistence",
+        "content": {
+          "type": "map",
+          "maps": [
+            "eastern_continent_persistence"
+          ]
+        }
+      },
+      {
+        "title": "Spirit Spring",
+        "content": {
+          "type": "map",
+          "maps": [
+            "eastern_continent_spirit_spring"
+          ]
+        }
+      },
+      {
+        "title": "Fifer's Spire",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "5F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_fifer_s_spire_5f"
+                ]
+              }
+            },
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_fifer_s_spire_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_fifer_s_spire_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_fifer_s_spire_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_fifer_s_spire_1f"
+                ]
+              }
+            },
+            {
+              "title": "Entrance",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_fifer_s_spire_entrance"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Pirates' Den",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_pirates_den_1f"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_pirates_den_b1"
+                ]
+              }
+            },
+            {
+              "title": "Surroundings",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_pirates_den_surroundings"
+                ]
+              }
+            },
+            {
+              "title": "Secret Room",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "eastern_continent_pirates_den_secret_room"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Merchantburg",
+        "content": {
+          "type": "map",
+          "maps": [
+            "eastern_continent_merchantburg"
+          ]
+        }
+      }
+    ]
+  },
+  "region_7": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_6"
+          ]
+        }
+      },
+      {
+        "title": "Wayfarer's Shrine",
+        "content": {
+          "type": "map",
+          "maps": [
+            "southern_mountains_region_wayfarer_s_shrine"
+          ]
+        }
+      },
+      {
+        "title": "Theddon",
+        "content": {
+          "type": "map",
+          "maps": [
+            "southern_mountains_region_theddon"
+          ]
+        }
+      },
+      {
+        "title": "Mt. Necrogond",
+        "content": {
+          "type": "map",
+          "maps": [
+            "southern_mountains_region_mt_necrogond"
+          ]
+        }
+      },
+      {
+        "title": "Maw of the Necrogond",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Exit",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_exit"
+                ]
+              }
+            },
+            {
+              "title": "L4",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_l4"
+                ]
+              }
+            },
+            {
+              "title": "L3",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_l3"
+                ]
+              }
+            },
+            {
+              "title": "L2 (Hole)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_l2_hole"
+                ]
+              }
+            },
+            {
+              "title": "L2 (Loop)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_l2_loop"
+                ]
+              }
+            },
+            {
+              "title": "L2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_l2"
+                ]
+              }
+            },
+            {
+              "title": "L1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_l1"
+                ]
+              }
+            },
+            {
+              "title": "Entrance",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_maw_of_the_necrogond_entrance"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Necrogond Shrine",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Interior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_necrogond_shrine_interior"
+                ]
+              }
+            },
+            {
+              "title": "Exterior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_necrogond_shrine_exterior"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Pit of Giaga",
+        "content": {
+          "type": "map",
+          "maps": [
+            "southern_mountains_region_pit_of_giaga"
+          ]
+        }
+      },
+      {
+        "title": "Baramos' Lair",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Baramos' Den",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_baramos_den"
+                ]
+              }
+            },
+            {
+              "title": "1F (Throne Room)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_1f_throne_room"
+                ]
+              }
+            },
+            {
+              "title": "1F (South-East Tower)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_1f_south_east_tower"
+                ]
+              }
+            },
+            {
+              "title": "1F (Central Tower)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_1f_central_tower"
+                ]
+              }
+            },
+            {
+              "title": "1F (East Tower)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_1f_east_tower"
+                ]
+              }
+            },
+            {
+              "title": "Entrance",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_entrance"
+                ]
+              }
+            },
+            {
+              "title": "Surroundings",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_surroundings"
+                ]
+              }
+            },
+            {
+              "title": "B1 (Passageway, jail)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_b1_passageway_jail"
+                ]
+              }
+            },
+            {
+              "title": "B1 (Passageway, path)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_b1_passageway_path"
+                ]
+              }
+            },
+            {
+              "title": "B1 (Passageway, underground)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "southern_mountains_region_baramos_lair_b1_passageway_underground"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_8": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_7"
+          ]
+        }
+      },
+      {
+        "title": "Wayfarer's Chapel",
+        "content": {
+          "type": "map",
+          "maps": [
+            "manoza_region_wayfarer_s_chapel"
+          ]
+        }
+      },
+      {
+        "title": "Manoza",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "manoza_region_manoza_town"
+                ]
+              }
+            },
+            {
+              "title": "Monster Arena",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "manoza_region_manoza_monster_arena"
+                ]
+              }
+            },
+            {
+              "title": "Manoza Castle",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "2F (Bedroom)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "manoza_region_manoza_manoza_castle_2f_bedroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "East Tower",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "manoza_region_manoza_manoza_castle_east_tower"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "manoza_region_manoza_manoza_castle_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "manoza_region_manoza_manoza_castle_b1"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B2",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "manoza_region_manoza_manoza_castle_b2"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Manoza Cave",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "manoza_region_manoza_cave_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "manoza_region_manoza_cave_b2"
+                ]
+              }
+            },
+            {
+              "title": "B3",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "manoza_region_manoza_cave_b3"
+                ]
+              }
+            },
+            {
+              "title": "B4",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "manoza_region_manoza_cave_b4"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_9": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_8"
+          ]
+        }
+      },
+      {
+        "title": "Shrine of the Everbird",
+        "content": {
+          "type": "map",
+          "maps": [
+            "ocean_areas_shrine_of_the_everbird"
+          ]
+        }
+      },
+      {
+        "title": "Grimland",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Hermitage",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_grimland_hermitage"
+                ]
+              }
+            },
+            {
+              "title": "Exterior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_grimland_exterior"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Lozamii",
+        "content": {
+          "type": "map",
+          "maps": [
+            "ocean_areas_lozamii"
+          ]
+        }
+      },
+      {
+        "title": "Lanson",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_lanson_town"
+                ]
+              }
+            },
+            {
+              "title": "Gaia's Navel",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "B1",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ocean_areas_lanson_gaia_s_navel_b1"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B2",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ocean_areas_lanson_gaia_s_navel_b2"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B3",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ocean_areas_lanson_gaia_s_navel_b3"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B4",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ocean_areas_lanson_gaia_s_navel_b4"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Shallows Shrine",
+        "content": {
+          "type": "map",
+          "maps": [
+            "ocean_areas_shallows_shrine"
+          ]
+        }
+      },
+      {
+        "title": "Ghost Ship",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Deck",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_ghost_ship_deck"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_ghost_ship_b1"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Shrine of Shackles",
+        "content": {
+          "type": "map",
+          "maps": [
+            "ocean_areas_shrine_of_shackles"
+          ]
+        }
+      },
+      {
+        "title": "Temple of Trials",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Entrance",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_entrance"
+                ]
+              }
+            },
+            {
+              "title": "West Trial",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_west_trial"
+                ]
+              }
+            },
+            {
+              "title": "South Trial",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_south_trial"
+                ]
+              }
+            },
+            {
+              "title": "East Trial",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_east_trial"
+                ]
+              }
+            },
+            {
+              "title": "North-West Trial",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_north_west_trial"
+                ]
+              }
+            },
+            {
+              "title": "North-East Trial",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_north_east_trial"
+                ]
+              }
+            },
+            {
+              "title": "Grand Dragon Room",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ocean_areas_temple_of_trials_grand_dragon_room"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "region_11": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Region overview",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overview_region_9"
+          ]
+        }
+      },
+      {
+        "title": "West Tantegel Harbour",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_areas_west_tantegel_harbour"
+          ]
+        }
+      },
+      {
+        "title": "Tantegel",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tantegel_town"
+                ]
+              }
+            },
+            {
+              "title": "Tantegel Castle",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "2F (Tower)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "alefgard_areas_tantegel_tantegel_castle_2f_tower"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F (Bedrooms)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "alefgard_areas_tantegel_tantegel_castle_2f_bedrooms"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F (Throne)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "alefgard_areas_tantegel_tantegel_castle_2f_throne"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "alefgard_areas_tantegel_tantegel_castle_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Gardens",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "alefgard_areas_tantegel_tantegel_castle_gardens"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "alefgard_areas_tantegel_tantegel_castle_b1"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Galen's House",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Interior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_galen_s_house_interior"
+                ]
+              }
+            },
+            {
+              "title": "Exterior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_galen_s_house_exterior"
+                ]
+              }
+            },
+            {
+              "title": "Basement",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_galen_s_house_basement"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Talontear Tunnel",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_talontear_tunnel_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_talontear_tunnel_b2"
+                ]
+              }
+            },
+            {
+              "title": "B3",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_talontear_tunnel_b3"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Tower of Rubiss",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "5F (Central)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_5f_central"
+                ]
+              }
+            },
+            {
+              "title": "5F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_5f"
+                ]
+              }
+            },
+            {
+              "title": "4F (Central)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_4f_central"
+                ]
+              }
+            },
+            {
+              "title": "4F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_4f"
+                ]
+              }
+            },
+            {
+              "title": "3F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_3f"
+                ]
+              }
+            },
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F (Top)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_1f_top"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_tower_of_rubiss_1f"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Kol",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_areas_kol"
+          ]
+        }
+      },
+      {
+        "title": "Quagmire Cave",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_areas_quagmire_cave"
+          ]
+        }
+      },
+      {
+        "title": "Craggy Cave",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_craggy_cave_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_craggy_cave_b2"
+                ]
+              }
+            },
+            {
+              "title": "B2 (Underground)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_craggy_cave_b2_underground"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Damdara",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_areas_damdara"
+          ]
+        }
+      },
+      {
+        "title": "Sanctum",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_areas_sanctum"
+          ]
+        }
+      },
+      {
+        "title": "Cantlin",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_cantlin_town"
+                ]
+              }
+            },
+            {
+              "title": "Monster Arena",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_cantlin_monster_arena"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Shrine of the Spirit",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "2F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_shrine_of_the_spirit_2f"
+                ]
+              }
+            },
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_shrine_of_the_spirit_1f"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Rimuldar",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_areas_rimuldar"
+          ]
+        }
+      },
+      {
+        "title": "Zoma's Citadel",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "1F",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_1f"
+                ]
+              }
+            },
+            {
+              "title": "B1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_b1"
+                ]
+              }
+            },
+            {
+              "title": "B2",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_b2"
+                ]
+              }
+            },
+            {
+              "title": "B3 (Hole)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_b3_hole"
+                ]
+              }
+            },
+            {
+              "title": "B3",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_b3"
+                ]
+              }
+            },
+            {
+              "title": "B4",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_b4"
+                ]
+              }
+            },
+            {
+              "title": "Altar of Sacrifice",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "alefgard_areas_zoma_s_citadel_altar_of_sacrifice"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "item_grid": {
+    "type": "itemgrid",
+    "item_margin": "2,2",
+    "item_size": "32,32",
+    "rows": [
+      [
+        "item_fading_jenny",
+        "item_sphere_of_light",
+        "item_mini_medal",
+        "item_mountaincleaver",
+        "item_staff_of_rain",
+        "item_sword_of_kings",
+        "item_gringham_whip",
+        "item_ortega_s_helm",
+        "item_auroral_helm",
+        "item_sacred_amulet",
+        "item_wrecking_ball",
+        "item_progressive_key",
+        "item_wakey_dust",
+        "item_dreamstone",
+        "item_royal_missive",
+        "item_ship",
+        "item_black_pepper",
+        "item_green_orb",
+        "item_ramia"
+      ],
+      [
+        "item_forging_hammer",
+        "item_purple_orb",
+        "item_red_orb",
+        "item_yellow_orb",
+        "item_blue_orb",
+        "item_zenithium",
+        "item_bottomless_pot",
+        "item_mod_rod",
+        "item_ra_s_mirror",
+        "item_lovers_locket",
+        "item_silver_orb",
+        "item_rainbow_drop",
+        "item_sunstone",
+        "item_orichalcum",
+        "item_broken_blade",
+        "item_faerie_flute",
+        "item_modmore_rod",
+        "item_boatman_s_bone"
+      ]
+    ]
+  },
+  "tracker_default": {
+    "type": "container",
+    "background": "#171717",
+    "content": {
+      "type": "dock",
+      "content": [
+        {
+          "type": "group",
+          "header": "Key items",
+          "dock": "bottom",
+          "content": {
+            "type": "layout",
+            "key": "item_grid"
+          }
+        },
+        {
+          "type": "layout",
+          "key": "tabbed_maps"
+        }
+      ]
+    }
+  },
+  "tabbed_maps": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Overworld Map",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overworld_map"
+          ]
+        }
+      },
+      {
+        "title": "Aliahan Continent",
+        "content": {
+          "type": "layout",
+          "key": "region_1"
+        }
+      },
+      {
+        "title": "Northwest Region",
+        "content": {
+          "type": "layout",
+          "key": "region_2"
+        }
+      },
+      {
+        "title": "Great Desert Region",
+        "content": {
+          "type": "layout",
+          "key": "region_3"
+        }
+      },
+      {
+        "title": "Portoga Region",
+        "content": {
+          "type": "layout",
+          "key": "region_4"
+        }
+      },
+      {
+        "title": "Central Region",
+        "content": {
+          "type": "layout",
+          "key": "region_5"
+        }
+      },
+      {
+        "title": "Eastern Continent",
+        "content": {
+          "type": "layout",
+          "key": "region_6"
+        }
+      },
+      {
+        "title": "Southern Mountains Region",
+        "content": {
+          "type": "layout",
+          "key": "region_7"
+        }
+      },
+      {
+        "title": "Manoza Region",
+        "content": {
+          "type": "layout",
+          "key": "region_8"
+        }
+      },
+      {
+        "title": "Ocean Areas",
+        "content": {
+          "type": "layout",
+          "key": "region_9"
+        }
+      },
+      {
+        "title": "Alefgard Map",
+        "content": {
+          "type": "map",
+          "maps": [
+            "alefgard_map"
+          ]
+        }
+      },
+      {
+        "title": "Alefgard Areas",
+        "content": {
+          "type": "layout",
+          "key": "region_11"
+        }
+      }
+    ]
+  }
+}

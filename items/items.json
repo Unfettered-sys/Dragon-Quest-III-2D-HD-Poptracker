@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Fading Jenny",
+    "type": "toggle",
+    "img": "images/items/217.png",
+    "codes": "item_fading_jenny"
+  },
+  {
+    "name": "Sphere of Light",
+    "type": "toggle",
+    "img": "images/items/263.png",
+    "codes": "item_sphere_of_light"
+  },
+  {
+    "name": "Mini Medal",
+    "type": "consumable",
+    "img": "images/items/11.png",
+    "codes": "item_mini_medal",
+    "max_quantity": 200
+  },
+  {
+    "name": "Mountaincleaver",
+    "type": "toggle",
+    "img": "images/items/250.png",
+    "codes": "item_mountaincleaver"
+  },
+  {
+    "name": "Staff of Rain",
+    "type": "toggle",
+    "img": "images/items/282.png",
+    "codes": "item_staff_of_rain"
+  },
+  {
+    "name": "Sword of Kings",
+    "type": "toggle",
+    "img": "images/items/287.png",
+    "codes": "item_sword_of_kings"
+  },
+  {
+    "name": "Gringham Whip",
+    "type": "toggle",
+    "img": "images/items/332.png",
+    "codes": "item_gringham_whip"
+  },
+  {
+    "name": "Ortega's Helm",
+    "type": "toggle",
+    "img": "images/items/165.png",
+    "codes": "item_ortega_s_helm"
+  },
+  {
+    "name": "Auroral Helm",
+    "type": "toggle",
+    "img": "images/items/284.png",
+    "codes": "item_auroral_helm"
+  },
+  {
+    "name": "Sacred Amulet",
+    "type": "toggle",
+    "img": "images/items/295.png",
+    "codes": "item_sacred_amulet"
+  },
+  {
+    "name": "Wrecking Ball",
+    "type": "consumable",
+    "img": "images/items/40.png",
+    "codes": "item_wrecking_ball",
+    "max_quantity": 3
+  },
+  {
+    "name": "Progressive Key",
+    "type": "consumable",
+    "img": "images/items/47.png",
+    "codes": "item_progressive_key",
+    "max_quantity": 3
+  },
+  {
+    "name": "Wakey Dust",
+    "type": "toggle",
+    "img": "images/items/90.png",
+    "codes": "item_wakey_dust"
+  },
+  {
+    "name": "Dreamstone",
+    "type": "toggle",
+    "img": "images/items/98.png",
+    "codes": "item_dreamstone"
+  },
+  {
+    "name": "Royal Missive",
+    "type": "toggle",
+    "img": "images/items/149.png",
+    "codes": "item_royal_missive"
+  },
+  {
+    "name": "Ship",
+    "type": "toggle",
+    "img": "images/items/150.png",
+    "codes": "item_ship"
+  },
+  {
+    "name": "Black Pepper",
+    "type": "toggle",
+    "img": "images/items/164.png",
+    "codes": "item_black_pepper"
+  },
+  {
+    "name": "Green Orb",
+    "type": "toggle",
+    "img": "images/items/181.png",
+    "codes": "item_green_orb"
+  },
+  {
+    "name": "Ramia",
+    "type": "toggle",
+    "img": "images/items/182.png",
+    "codes": "item_ramia"
+  },
+  {
+    "name": "Forging Hammer",
+    "type": "toggle",
+    "img": "images/items/184.png",
+    "codes": "item_forging_hammer"
+  },
+  {
+    "name": "Purple Orb",
+    "type": "toggle",
+    "img": "images/items/192.png",
+    "codes": "item_purple_orb"
+  },
+  {
+    "name": "Red Orb",
+    "type": "toggle",
+    "img": "images/items/201.png",
+    "codes": "item_red_orb"
+  },
+  {
+    "name": "Yellow Orb",
+    "type": "toggle",
+    "img": "images/items/211.png",
+    "codes": "item_yellow_orb"
+  },
+  {
+    "name": "Blue Orb",
+    "type": "toggle",
+    "img": "images/items/219.png",
+    "codes": "item_blue_orb"
+  },
+  {
+    "name": "Zenithium",
+    "type": "toggle",
+    "img": "images/items/220.png",
+    "codes": "item_zenithium"
+  },
+  {
+    "name": "Bottomless Pot",
+    "type": "toggle",
+    "img": "images/items/224.png",
+    "codes": "item_bottomless_pot"
+  },
+  {
+    "name": "Mod Rod",
+    "type": "toggle",
+    "img": "images/items/234.png",
+    "codes": "item_mod_rod"
+  },
+  {
+    "name": "Ra's Mirror",
+    "type": "toggle",
+    "img": "images/items/243.png",
+    "codes": "item_ra_s_mirror"
+  },
+  {
+    "name": "Lovers' Locket",
+    "type": "toggle",
+    "img": "images/items/246.png",
+    "codes": "item_lovers_locket"
+  },
+  {
+    "name": "Silver Orb",
+    "type": "toggle",
+    "img": "images/items/258.png",
+    "codes": "item_silver_orb"
+  },
+  {
+    "name": "Rainbow Drop",
+    "type": "toggle",
+    "img": "images/items/267.png",
+    "codes": "item_rainbow_drop"
+  },
+  {
+    "name": "Sunstone",
+    "type": "toggle",
+    "img": "images/items/271.png",
+    "codes": "item_sunstone"
+  },
+  {
+    "name": "Orichalcum",
+    "type": "toggle",
+    "img": "images/items/273.png",
+    "codes": "item_orichalcum"
+  },
+  {
+    "name": "Broken Blade",
+    "type": "toggle",
+    "img": "images/items/277.png",
+    "codes": "item_broken_blade"
+  },
+  {
+    "name": "Faerie Flute",
+    "type": "toggle",
+    "img": "images/items/285.png",
+    "codes": "item_faerie_flute"
+  },
+  {
+    "name": "Modmore Rod",
+    "type": "toggle",
+    "img": "images/items/528.png",
+    "codes": "item_modmore_rod"
+  },
+  {
+    "name": "Boatman's Bone",
+    "type": "toggle",
+    "img": "images/items/197.png",
+    "codes": "item_boatman_s_bone"
+  }
+]

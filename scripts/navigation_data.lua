@@ -1,0 +1,1 @@
+-- Navigation paths are embedded in map_sync.lua.

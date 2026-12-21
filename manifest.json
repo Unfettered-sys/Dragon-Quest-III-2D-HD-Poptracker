@@ -1,0 +1,16 @@
+{
+  "name": "Dragon Quest III HD-2D Archipelago",
+  "game_name": "Dragon Quest III HD-2D Remake",
+  "package_uid": "dq3hd2d_ap_maps",
+  "package_version": "0.4.0",
+  "author": "DQ3AP map contributors / Codex",
+  "min_poptracker_version": "0.33.0",
+  "variants": {
+    "standard": {
+      "display_name": "Map Tracker",
+      "flags": [
+        "ap"
+      ]
+    }
+  }
+}
